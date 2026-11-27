@@ -1,0 +1,16 @@
+{
+  "name": "BitkiTanı - AI Bitki Rehberi",
+  "short_name": "BitkiTanı",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ecfdf5",
+  "theme_color": "#047857",
+  "description": "Kamera ile bitki tanımlama, hastalık teşhisi, sulama takibi ve keşif haritası",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23047857'/><text y='.9em' x='12' font-size='72'>🌿</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
